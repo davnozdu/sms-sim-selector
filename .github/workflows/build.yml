@@ -3,6 +3,10 @@ name: Build
 on:
   push:
     branches: [ main ]
+    paths-ignore:
+      - '**.md'
+      - '.github/FUNDING.yml'
+      - 'LICENSE*'
   pull_request:
   workflow_dispatch:
 
