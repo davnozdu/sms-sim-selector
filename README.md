@@ -1,5 +1,7 @@
 # SMS SIM Selector
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 KernelSU / Magisk / APatch module that keeps the **default SIM for SMS** on your choice.
 
 No app, no UI, no reboot dance — one Action button and the choice sticks.
@@ -133,3 +135,13 @@ or install from the module manager. Updates are delivered automatically through
 ## License
 
 MIT
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
